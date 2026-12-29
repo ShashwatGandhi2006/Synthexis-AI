@@ -1,0 +1,2 @@
+# API reference
+The local backend exposes OpenAPI at /openapi.json and Swagger UI at /docs. Main endpoints: GET /api/health; GET /api/projects; POST /api/projects/demo, /zip, /folder, /github; project-scoped /index, /file, /search, /impact, /chat, /tests, /candidates, /propose, /history, /restore, /rules, /agents, /activity, /documentation, /report. The actual OpenAPI schema contains request parameters and types. All operations are local and project-scoped.

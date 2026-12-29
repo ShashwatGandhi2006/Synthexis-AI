@@ -1,0 +1,2 @@
+# Deployment
+The supported deployment is a single local user on Windows. Do not directly host this application publicly. A future hosted design needs authentication, per-tenant workspaces and authorization, secure secret storage, request rate limits, job queues, hardened isolated execution workers and an appropriately provisioned model server. Ollama local models and Docker containers do not run on a static website hosting provider. The built client can be served by FastAPI locally; no paid hosting is needed.
